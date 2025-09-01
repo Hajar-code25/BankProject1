@@ -1,0 +1,5 @@
+﻿  BANK n°1.cpp
+C:\Users\User\source\repos\BANK n°1\BANK n°1\BANK n°1.cpp(27,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\User\source\repos\BANK n°1\BANK n°1\BANK n°1.cpp(302,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\Users\User\source\repos\BANK n°1\BANK n°1\BANK n°1.cpp(337,1): warning C4715: 'UpdateClientDatabyAccountNumber': not all control paths return a value
+  BANK n°1.vcxproj -> C:\Users\User\source\repos\BANK n°1\x64\Debug\BANK n°1.exe
