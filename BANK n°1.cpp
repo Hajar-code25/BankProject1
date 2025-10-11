@@ -423,7 +423,7 @@ short ReadMainMenueOption()
     return Choice;
 }
 
-void PerfromMainMenueOption(enMainMenueOptions MainMenueOption)
+void PerformMainMenueOption(enMainMenueOptions MainMenueOption)
 {
     switch (MainMenueOption)
     {
@@ -482,7 +482,7 @@ void ShowMainMenue()
     cout << "\t[5] Find Client.\n";
     cout << "\t[6] Exit.\n";
     cout << "===========================================\n";
-    PerfromMainMenueOption((enMainMenueOptions)ReadMainMenueOption());
+    PerformMainMenueOption((enMainMenueOptions)ReadMainMenueOption());
 }
 int main()
 {
